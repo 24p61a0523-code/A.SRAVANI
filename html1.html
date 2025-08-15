@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adopt Me Contact</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background-image: url('https://media.istockphoto.com/id/1347146491/vector/blue-and-white-cat-or-dog-seamless-pattern-meow-and-cat-paws-background-vector-illustration.jpg?s=612x612&w=0&k=20&c=sjNgitN01bFmXkwJBuC2WzRTgKTnhnb2yh9cJ0rsxVU=');
+        
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+    }
+    .card {
+        background: white;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        max-width: 400px;
+        width: 90%;
+        text-align: center;
+        animation: fadeIn 1s ease-in-out;
+    }
+    @keyframes fadeIn {
+        from {opacity: 0; transform: translateY(20px);}
+        to {opacity: 1; transform: translateY(0);}
+    }
+    h2 {
+        font-size: 1.8rem;
+        margin-bottom: 10px;
+        color: #d81b60;
+    }
+    h2 i {
+        color: #ff4081;
+        margin-right: 8px;
+    }
+    p {
+        font-size: 0.95rem;
+        color: #555;
+        margin-bottom: 20px;
+    }
+    .btn {
+        display: block;
+        background: #ff80ab;
+        color: white;
+        text-decoration: none;
+        padding: 12px;
+        border-radius: 8px;
+        margin: 10px 0;
+        font-size: 1rem;
+        transition: transform 0.2s ease, background 0.3s ease;
+    }
+    .btn i {
+        margin-right: 8px;
+    }
+    .over {
+        transform: scale(1.05);
+        background: #ec407a;
+    }
+    .note {
+        font-size: 0.85rem;
+        color: #444;
+        margin-top: 15px;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h2><i class="fa-solid fa-paw"></i>Want to take Max home?</h2>
+    
+    <a href="tel:+9392548632" class="btn"><i class="fa-solid fa-phone"></i> Phone: +9392548632</a>
+    <a href="mailto:Max@lovepets.com" class="btn"><i class="fa-solid fa-envelope"></i> Email: Max@lovepets.com</a>
+    <a href="https://goo.gl/maps" target="_blank" class="btn"><i class="fa-solid fa-map-marker-alt"></i> Visit: Love Pets </a>
+    <p class="note">Our team will contact you soon.</p>
+</div>
+
+</body>
+</html>
